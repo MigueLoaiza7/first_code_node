@@ -2,18 +2,28 @@
   "name": "first_code_node",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "main.js",
+  "type": "module",
   "scripts": {
+    "start": "node --watch app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/JhostynD/first_code_node.git"
+    "url": "git+https://github.com/MigueLoaiza7/first_code_node.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/JhostynD/first_code_node/issues"
+    "url": "https://github.com/MiguelLoaiza7/first_code_node/issues"
   },
-  "homepage": "https://github.com/JhostynD/first_code_node#readme"
+  "homepage": "https://github.com/MiguelLoaiza7/first_code_node#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "prisma": "^6.18.0"
+  },
+  "devDependencies": {
+    "@prisma/client": "^6.18.0"
+  }
 }
